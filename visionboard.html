@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vision Board</title>
+    <link rel="stylesheet" href="css/styleboard.css" />
+</head>
+<body>
+
+    <h1>Student Fun Zone - Vision Board</h1>
+  
+    <div class="toolbar">
+        <button id="addNoteBtn">+ Post It</button>
+        <button id="addImageBtn">+ Slika</button>
+        <button id="addQuoteBtn">+ Citat</button>
+        <button id="saveBtn">Snimi</button>
+        <button id="clearBtn">Očisti ploču</button>
+    </div>
+
+    <div id="board"></div>
+    <div id="emailModal" class="modal">
+    <div class="modal-content">
+        <h3>Pošalji Kanban ploču</h3>
+        <input type="email" id="emailInput" placeholder="Unesite email..." />
+        <div class="modal-buttons">
+            <button id="sendEmail">Pošalji</button>
+            <button id="cancelEmail">Poništi</button>
+        </div>
+    </div>
+    </div>
+
+
+    <button id="pdfBtn">Snimi kao PDF</button>
+    <button id="emailBtn">Pošalji mailom</button>
+
+
+    <footer>
+        <p>Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla</p>
+    </footer>
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/javascriptboard.js"></script>
+</body>
+</html>

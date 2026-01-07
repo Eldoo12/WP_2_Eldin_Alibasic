@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/ang.css" type="text/css" />
+  <title>Login / Register</title>
+</head>
+<body>
+
+<input type="text" id="name" placeholder="Ime">
+<input type="email" id="email">
+<input type="password" id="password">
+
+<select id="theme">
+  <option value="green">Green</option>
+  <option value="blue">Blue</option>
+  <option value="dark">Dark</option>
+</select>
+
+<script>
+const users = JSON.parse(localStorage.getItem("users")) || [];
+
+users.push({
+  name,
+  email,
+  password,
+  theme,
+  modules: []
+});
+
+localStorage.setItem("users", JSON.stringify(users));
+</script>
+
+
+</body>
+</html>

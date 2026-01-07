@@ -1,0 +1,19 @@
+body {
+  background: var(--bg);
+  color: var(--primary);
+}
+
+.theme-green {
+  --bg: #e8f5e9;
+  --primary: #2e7d32;
+}
+
+.theme-blue {
+  --bg: #e3f2fd;
+  --primary: #1565c0;
+}
+
+.theme-dark {
+  --bg: #121212;
+  --primary: #90caf9;
+}

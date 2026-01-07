@@ -1,0 +1,199 @@
+html
+{
+    background: #e6ebf0;
+}
+
+body
+{
+    font-size:13px;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color:#2f3a44;
+    margin:0;
+    line-height:1.7;
+}
+
+/* HEADER */
+header
+{
+    width:80%;
+    margin: 20px auto 0 auto;
+    background-color: #ffffff;
+    border-bottom: 4px solid #2b6cb0;
+}
+
+header img
+{
+    margin: 20px;
+}
+
+/* NAVIGATION */
+nav
+{
+    background-color: #2b6cb0;
+    text-align: center;
+    padding: 5px 0;
+}
+
+nav ul
+{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li
+{
+    display: inline-block;
+}
+
+nav a,
+nav a:visited
+{
+    color: #ffffff;
+    padding: 12px 25px;
+    display: inline-block;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav a:hover
+{
+    background-color: #1e4e8c;
+}
+
+/* CONTENT */
+article
+{
+    width:80%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px 50px;
+    box-sizing: border-box;
+    min-height: 600px;
+    border-bottom: 3px solid #2b6cb0;
+}
+
+article img
+{
+    float: left;
+    margin: 0 20px 20px 0;
+    border: 3px solid #d6dbe1;
+}
+
+/* HEADINGS */
+h2, h3
+{
+    color: #2b6cb0;
+    border-bottom: 1px solid #d6dbe1;
+    padding-bottom: 5px;
+}
+
+/* LINKS */
+a
+{
+    color: #2b6cb0;
+    font-weight: bold;
+}
+
+a:hover
+{
+    color: #1e4e8c;
+}
+
+/* TABLE */
+table
+{
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+th
+{
+    background-color: #dbe7f3;
+    color: #2b6cb0;
+    height: 35px;
+}
+
+td, th
+{
+    border: 1px solid #b8c4d1;
+    padding: 8px;
+    font-size: 12px;
+}
+
+tr:nth-child(even)
+{
+    background-color: #f4f7fb;
+}
+
+td:nth-child(4)
+{
+    text-align: right;
+}
+
+/* FORMS */
+fieldset
+{
+    width:60%;
+    margin-bottom:20px;
+    background-color:#f4f7fb;
+    border: 1px solid #b8c4d1;
+    padding: 15px;
+}
+
+fieldset legend
+{
+    color: #2b6cb0;
+    font-weight:bold;
+}
+
+label
+{
+    display:inline-block;
+    width:35%;
+}
+
+select,
+input[type=text],
+input[type=email],
+textarea
+{
+    width:60%;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    padding: 5px;
+}
+
+input[type=checkbox]
+{
+    margin-left:35%;
+}
+
+/* BUTTONS */
+button
+{
+    background-color: #2b6cb0;
+    color:white;
+    font-weight:bold;
+    border:none;
+    padding:12px 35px;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+button:hover
+{
+    background-color: #1e4e8c;
+}
+
+/* FOOTER */
+footer
+{
+    margin-top: 30px;
+    padding: 15px 0;
+    background: #2f3a44;
+    color: #ffffff;
+    text-align: center;
+}
