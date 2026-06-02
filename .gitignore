@@ -1,4 +1,11 @@
 node_modules/
+<<<<<<< HEAD
 .angular/
 dist/
 out-tsc/
+=======
+dist/
+.angular/
+.vscode/
+.idea/
+>>>>>>> 31a1367e8496da0421e60a2a89c0ea1978544b40
