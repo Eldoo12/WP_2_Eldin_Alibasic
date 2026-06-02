@@ -1,0 +1,37 @@
+h2 {
+  text-align: center;
+  color: #1e73be; /* opcionalno, isto kao i tekst na boxovima */
+  margin-bottom: 20px; /* malo prostora ispod */
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+.fun-zone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.fun-box {
+  background-color: #1e73be;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.fun-box:hover {
+  transform: scale(1.05);
+  background-color: #0056b3;
+}
+
+.fun-child {
+  margin-top: 30px;
+}
+
+

@@ -1,0 +1,183 @@
+html {
+  background: #e9f0f7;
+}
+
+body {
+  font-size: 14px;
+  font-family: 'Arial', Verdana, sans-serif;
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Tekst i linkovi */
+a, a:hover, a:visited, a:active {
+  color: #1e73be;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+h2, h3 {
+  color: #1565c0;
+}
+
+/* Glavni sadržaj */
+article {
+  width: 80%;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  padding: 30px 50px;
+  box-sizing: border-box;
+  border-bottom: 3px solid #1e73be;
+  min-height: calc(100vh - 220px);
+  border-radius: 0 0 8px 8px;
+}
+
+article img {
+  float: right;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+}
+
+article ul {
+  margin: 15px 0;
+  padding-left: 40px;
+}
+
+article ul li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px 0;
+  background: #1e73be;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 0 0 8px 8px;
+}
+
+/* Kontakt forma */
+.kontakt-forma {
+  margin: 30px 0;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 2px solid #1e73be;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.kontakt-forma h3 {
+  color: #1565c0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.kontakt-forma form fieldset {
+  border: 1px solid #1e73be;
+  border-radius: 6px;
+  padding: 15px 20px;
+}
+
+.kontakt-forma form legend {
+  font-weight: bold;
+  color: #0d47a1;
+  padding: 0 10px;
+}
+
+.kontakt-forma label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.kontakt-forma input[type="text"],
+.kontakt-forma input[type="email"],
+.kontakt-forma select,
+.kontakt-forma textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.kontakt-forma textarea {
+  resize: vertical;
+}
+
+.kontakt-forma input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.kontakt-forma button[type="submit"] {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: #1e73be;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.kontakt-forma button[type="submit"]:hover {
+  background-color: #0d47a1;
+}
+
+/* Responsive forma */
+@media (max-width: 768px) {
+  .kontakt-forma {
+    padding: 15px;
+  }
+  .kontakt-forma input[type="text"],
+  .kontakt-forma input[type="email"],
+  .kontakt-forma select,
+  .kontakt-forma textarea {
+    font-size: 13px;
+  }
+}
+
+/* Slika srca */
+.kontakt-srce {
+    display: block;
+    margin: -10px auto 20px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive article i footer */
+@media (max-width: 768px) {
+  article {
+    width: 90%;
+    padding: 20px 30px;
+  }
+
+  article img {
+    float: none;
+    display: block;
+    margin: 20px auto;
+  }
+
+  article, footer {
+    width: 90%;
+  }
+}

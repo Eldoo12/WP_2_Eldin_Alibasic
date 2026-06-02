@@ -1,0 +1,11 @@
+<h2>Profil korisnika</h2>
+<section class="profile-container">
+  <div *ngIf="loggedIn; else notLogged">
+    <p><strong>Ime:</strong> {{ name }}</p>
+    <p><strong>Email:</strong> {{ email }}</p>
+    <pre>{{ userData | json }}</pre>
+  </div>
+  <ng-template #notLogged>
+    <p>Korisnik nije ulogovan.</p>
+  </ng-template>
+</section>

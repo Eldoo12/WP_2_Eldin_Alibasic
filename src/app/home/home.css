@@ -1,0 +1,90 @@
+html {
+  background: #e9f0f7;
+}
+
+body {
+  font-size: 14px;
+  font-family: 'Arial', Verdana, sans-serif;
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Tekst i linkovi */
+a, a:hover, a:visited, a:active {
+  color: #1e73be;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+h2, h3 {
+  color: #1565c0;
+}
+
+/* Glavni sadržaj */
+article {
+  width: 80%;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  padding: 30px 50px;
+  box-sizing: border-box;
+  border-bottom: 3px solid #1e73be;
+  min-height: calc(100vh - 220px);
+  border-radius: 0 0 8px 8px;
+}
+
+article img {
+  float: right;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+}
+
+article ul {
+  margin: 15px 0;
+  padding-left: 40px;
+}
+
+article ul li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px 0;
+  background: #1e73be;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 0 0 8px 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  article {
+    width: 90%;
+    padding: 20px 30px;
+  }
+
+  article img {
+    float: none;
+    display: block;
+    margin: 20px auto;
+  }
+
+  article, footer {
+    width: 90%;
+  }
+}
